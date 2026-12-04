@@ -116,7 +116,7 @@ main{padding:22px 0 60px}
 
 <script>
 {
-const M='media/';
+const P=location.pathname,M=(P.endsWith('/')?P:(/\.html?$/.test(P)?P.replace(/[^/]*$/,''):P+'/'))+'media/';
 const W=[
 {id:'wu-arm-circles',name:'Arm circles',tag:'Loosen the shoulders',dose:[['Do','10 forward + 10 back']],video:'wu-arm-circles',stills:[['start','Arms low'],['finish','Arms at shoulder height']],
  steps:['Stand tall, arms straight out to the sides at shoulder height.','Start with small circles and make them bigger every few reps.','After 10, switch direction.'],
