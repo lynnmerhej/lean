@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>LEAN Upper Body Program</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday coaching, a client's own gym companion
+   IDEA a coach's training card: one exercise per card, video first, notes underneath
+   PICTURE Lynn's own demo videos, large, with start/finish stills
+   COLOUR LEAN midnight violet ground, lighter violet panels, yellow accent for what to do
+   TYPE Barlow Condensed for names and numbers, Barlow for text
+   LAYOUT header + week strip, sticky tabs, cards: video left/notes right on wide, stacked on phone */
+:root{color-scheme:dark;--bg:#120d26;--panel:#1d1638;--panel2:#271e4a;--line:#3a2f66;--ink:#f3f0ff;--soft:#b9b0dc;--y:#ffd43b;--v:#8b6cff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em;line-height:1.05}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:linear-gradient(160deg,#241a4d 0%,var(--bg) 70%);padding:28px 0 22px}
+.brand{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;color:var(--y);letter-spacing:.04em}
+.brand span{color:var(--soft);font-weight:600;font-size:16px;letter-spacing:0;margin-left:8px}
+.top h1{font-size:clamp(36px,6vw,54px);font-weight:800;margin:14px 0 8px;text-wrap:balance}
+.top p{color:var(--soft);margin:0;max-width:60ch}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:22px}
+.d{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center;min-height:74px}
+.d b{display:block;font-size:13px;color:var(--soft);font-weight:500}
+.d i{display:block;font-style:normal;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:18px;margin-top:4px}
+.d.on{background:var(--y);border-color:var(--y);color:#1a1300}.d.on b{color:#4a3c00}
+.d.me{background:var(--v);border-color:var(--v)}.d.me b{color:#e8e1ff}
+.rest{margin-top:20px;background:var(--panel);border:1px solid var(--y);border-radius:12px;padding:14px 16px;max-width:60ch}
+.rest b{color:var(--y)}
+@media(max-width:520px){.d i{font-size:15px}.d{padding:7px 2px;min-height:66px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">LEAN <span>by Lynn Merhej</span></div>
+    <h1>Your 2-day upper body program</h1>
+    <p>These are the days you train on your own. Legs stay with me on site. Warm up, then do the exercises in order. Every exercise has a video of me doing it, how to set the machine, and what to watch for.</p>
+    <div class="rest"><b>Rest day between your sessions.</b> Never do Day A and Day B on back-to-back days. Leave at least one rest day between them, and between them and your leg session with me.</div>
+  </div>
+</header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+.tabs a{flex:none;text-decoration:none;color:var(--soft);font-weight:600;padding:10px 16px;border-radius:999px;border:1px solid var(--line);min-height:44px;display:flex;align-items:center}
+.tabs a[aria-current=page]{background:var(--y);color:#1a1300;border-color:var(--y)}
+.tabs a:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+</style>
+<nav class="tabs"><div class="wrap">
+  <a href="#warm-up" data-v="warm-up">Warm-up</a>
+  <a href="#day-a" data-v="day-a">Day A</a>
+  <a href="#day-b" data-v="day-b">Day B</a>
+  <a href="#guide" data-v="guide">How it works</a>
+</div></nav>
+
+<style>
+main{padding:22px 0 60px}
+.vh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 20px;margin-bottom:16px}
+.vh h2{font-size:clamp(32px,5vw,44px);font-weight:800;margin:0}
+.vh p{margin:4px 0 0;color:var(--soft)}
+.reset{background:none;border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:10px 16px;font:600 14px Barlow,sans-serif;min-height:44px;cursor:pointer}
+.reset:hover{border-color:var(--soft);color:var(--ink)}
+.card{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
+.card.done{border-color:var(--y)}
+.media video,.ph{width:100%;aspect-ratio:9/16;border-radius:12px;background:#0b0818;display:block;object-fit:cover}
+.ph{display:grid;place-items:center;text-align:center;color:var(--soft);border:1px dashed var(--line);padding:20px}
+.ph b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+.alt{margin-top:10px}
+.alt summary{cursor:pointer;color:var(--y);font-weight:600;min-height:44px;display:flex;align-items:center}
+.stills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.stills.one{grid-template-columns:minmax(0,1fr)}
+.stills figure{margin:0}
+.stills img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.stills figcaption{font-size:13px;color:var(--soft);margin-top:3px}
+.hd{display:flex;gap:14px;align-items:start}
+.n{flex:none;width:44px;height:44px;border-radius:12px;background:var(--y);color:#1a1300;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px}
+.hd h3{font-size:clamp(26px,3.4vw,32px);font-weight:800;margin:0}
+.tag{display:inline-block;font-size:13px;color:var(--soft);margin-top:4px}
+.dose{display:grid;grid-template-columns:repeat(auto-fit,minmax(6.5em,1fr));gap:8px;margin:16px 0}
+.dose div{background:var(--panel2);border-radius:10px;padding:8px 12px}
+.dose b{display:block;font-size:13px;color:var(--soft);font-weight:500}
+.dose .num{font-size:24px;font-weight:800;white-space:nowrap}
+.sec h4{margin:16px 0 6px;font-size:15px;color:var(--y);font-weight:600}
+.sec ol,.sec ul{margin:0;padding-left:20px}
+.sec li{margin-bottom:5px}
+.sec p{margin:0}
+.avoid li::marker{content:"✕  ";color:#ff8a8a}
+.log{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.log label{font-size:14px;color:var(--soft)}
+.log input[type=text]{width:7.5em;font:16px Barlow,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.log input:focus-visible,.set:focus-visible{outline:2px solid var(--y);outline-offset:2px}
+.sets{display:flex;gap:6px}
+.set{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--soft);font:800 18px "Barlow Condensed",sans-serif;cursor:pointer}
+.set[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#1a1300}
+@media(max-width:700px){.card{grid-template-columns:minmax(0,1fr);padding:14px}.media{max-width:300px;width:100%;margin:0 auto}.tabs a{padding:10px 13px}}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.g .box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}
+.g h3{font-size:26px;margin:0 0 8px;font-weight:800;color:var(--y)}
+.g p,.g li{color:var(--ink)}
+.g ul{padding-left:20px;margin:0}
+.foot{color:var(--soft);font-size:14px;text-align:center;padding:10px 0 30px}
+</style>
+<main><div class="wrap" id="view"></div></main>
+<div class="foot wrap">LEAN by Lynn Merhej · Questions or not sure about your form? Send me a video on WhatsApp.</div>
+
+<script>
+{
+const M='media/';
+const W=[
+{id:'wu-arm-circles',name:'Arm circles',tag:'Loosen the shoulders',dose:[['Do','10 forward + 10 back']],video:'wu-arm-circles',stills:[['start','Arms low'],['finish','Arms at shoulder height']],
+ steps:['Stand tall, arms straight out to the sides at shoulder height.','Start with small circles and make them bigger every few reps.','After 10, switch direction.'],
+ avoid:['Shrugging your shoulders up to your ears','Swinging fast. Keep it smooth and controlled']},
+{id:'wu-cat-cow',name:'Cat-cow',tag:'Mobilise the spine',dose:[['Do','8 slow reps']],video:'wu-cat-cow',stills:[['start','Cat (round)'],['finish','Cow (arch)']],
+ setup:['On hands and knees on a mat: hands under shoulders, knees under hips.'],
+ steps:['Breathe out and round your back up to the ceiling, chin tucked (cat).','Breathe in, let your belly drop and lift your chest, looking slightly forward (cow).','Move slowly with your breath, about 3 seconds each way.'],
+ avoid:['Bending your elbows','Rushing between positions']},
+{id:'wu-pass-through',name:'Band pass-throughs',tag:'Open the shoulders and chest',dose:[['Do','10 reps']],video:'wu-pass-through',stills:[['start','Start'],['finish','Overhead']],
+ setup:['Use a light band. Hold it with a very wide grip, arms straight in front of your hips.'],
+ steps:['Keeping your arms straight, lift the band up over your head.','Keep going behind you as far as is comfortable.','Come back the same way to the front.'],
+ avoid:['Bending your elbows to get it over. Widen your grip instead','Arching your lower back. Keep your ribs down']},
+{id:'wu-pull-apart',name:'Band pull-aparts',tag:'Wake up the upper back',dose:[['Do','15 reps']],video:'wu-pull-apart',stills:[['start','Start'],['finish','Pulled apart']],
+ setup:['Hold the band at shoulder height, arms straight, hands about shoulder-width apart.'],
+ steps:['Pull the band apart by squeezing your shoulder blades together until it reaches your chest.','Hold 1 second.','Come back slowly, about 2 seconds.'],
+ avoid:['Shrugging your shoulders up','Leaning back to help']},
+{id:'wu-ext-rotation',name:'Band external rotation',tag:'Protect the shoulder joint',dose:[['Do','12 each side']],video:'wu-ext-rotation',stills:[['start','Start'],['finish','Rotated out']],
+ setup:['Tie a light band to a rack at elbow height.','Stand side-on to it. The working arm is the one farther from the rack.','Elbow bent to 90° and glued to your side (a small towel under the arm helps).'],
+ steps:['Start with your forearm across your belly.','Rotate the forearm outward, away from your body, keeping the elbow at your side.','Come back slowly. Turn around and do the other arm.'],
+ avoid:['Elbow drifting away from your body','Twisting your torso to move the band']}
+];
+const A=[
+{id:'a-seated-row',name:'Seated cable row',tag:'Back · neutral grip',dose:[['Sets','3'],['Reps','10–12'],['Rest','90s']],video:'a-seated-row',video2:['a-seated-row-back','View from behind'],stills:[['start','Arms long'],['finish','Pulled in']],
+ setup:['Clip the V-handle (palms facing each other) onto the low cable.','Pick a weight, sit down and put your feet on the footplates with knees slightly bent.','Grab the handle and sit tall, arms straight, chest up.'],
+ steps:['Pull the handle to your belly button, elbows close to your body.','Squeeze your shoulder blades together for 1 second.','Let your arms go long again slowly, without rounding your lower back.'],
+ feel:'Middle of your back and under your arms.',avoid:['Rocking your body back and forth to move the weight','Shrugging your shoulders up','Rounding your lower back at the front'],breathe:'Breathe out as you pull, in as you let go.'},
+{id:'a-db-bench',name:'Flat DB bench press',tag:'Chest',dose:[['Sets','3'],['Reps','8–10'],['Rest','90s']],video:'a-db-bench',stills:[['start','Setup on the thighs'],['finish','Top']],
+ setup:['Sit on the end of a flat bench with the dumbbells standing on your thighs.','Lie back and use your knees to help bring them up over your chest.','Feet flat on the floor, shoulder blades squeezed back and down into the bench.'],
+ steps:['Start with arms straight over your chest.','Lower slowly (3 seconds) until the dumbbells are at chest level, elbows about 45° from your body.','Press back up and bring the dumbbells slightly toward each other.'],
+ feel:'Chest, and a little in the front of the shoulders and the triceps.',avoid:['Elbows flared straight out to the sides','Bouncing at the bottom','Lifting your hips off the bench'],breathe:'Breathe in on the way down, out as you press.',extra:'To finish, bring the dumbbells back to your chest, then rock up to sitting with them on your thighs. Do not drop them out to the sides.'},
+{id:'a-machine-row',name:'Chest-supported row (machine)',tag:'Back',dose:[['Sets','3'],['Reps','10–12'],['Rest','75s']],video:'a-machine-row',stills:[['start','Arms long'],['finish','Pulled back']],
+ setup:['Adjust the seat so the pad sits on your upper chest and you can just reach the handles with straight arms.','Feet on the platform. If it is plate-loaded, put the same plates on both sides.','Use the neutral handles (palms facing each other).'],
+ steps:['Keep your chest on the pad the whole time.','Pull the handles back, driving your elbows behind you.','Squeeze 1 second, then let your arms go long slowly.'],
+ feel:'Middle back and the back of your shoulders.',avoid:['Chest coming off the pad to help','Shrugging','Jerking the weight'],breathe:'Out as you pull, in as you return.'},
+{id:'a-lateral-raise',name:'DB lateral raise',tag:'Shoulders',dose:[['Sets','3'],['Reps','12–15'],['Rest','60s']],video:'a-lateral-raise',stills:[['finish','Start'],['start','Top']],
+ setup:['Take light dumbbells. This one is about control, not weight.','Stand tall, soft knees, lean very slightly forward, dumbbells by your sides.'],
+ steps:['With a small bend in the elbows, raise your arms out to the sides up to shoulder height.','Lead with your elbows, not your hands.','Pause 1 second, then lower slowly (3 seconds).'],
+ feel:'The side of your shoulders.',avoid:['Swinging the weights up','Lifting above shoulder height','Shrugging. Keep your neck long'],breathe:'Out as you raise, in as you lower.'},
+{id:'a-face-pull',name:'Cable face pull',tag:'Upper back · rear shoulders',dose:[['Sets','3'],['Reps','12–15'],['Rest','60s']],video:'a-face-pull',stills:[['start','Arms long'],['finish','Pulled to the face']],
+ setup:['Clip the rope onto the cable and set the pulley at forehead height.','Hold one end in each hand, thumbs pointing back toward you.','Step back until your arms are straight and the weight lifts. Stand with soft knees.'],
+ steps:['Pull the rope toward your eyes, pulling the two ends apart.','Elbows stay high, out to the sides. Hands finish beside your ears.','Hold 1 second, then let your arms go long slowly.'],
+ feel:'Back of the shoulders and between the shoulder blades.',avoid:['Pulling to your chest or neck','Elbows dropping down','Going too heavy and leaning back'],breathe:'Out as you pull, in as you return.'},
+{id:'a-incline-curl',name:'Incline DB curl',tag:'Biceps',dose:[['Sets','3'],['Reps','10–12'],['Rest','60s']],video:'a-incline-curl',stills:[['start','Arms hanging'],['finish','Curled']],
+ setup:['Set the bench to about 45–60°.','Sit back with your head and back on the pad, arms hanging straight down, palms facing forward.','Use lighter dumbbells than for a standing curl.'],
+ steps:['Curl the dumbbells up without moving your upper arms. Elbows keep pointing down.','Squeeze at the top.','Lower slowly all the way until your arms are straight.'],
+ feel:'Biceps, with a stretch at the bottom.',avoid:['Elbows swinging forward','Half reps. Go all the way down','Shoulders coming off the pad'],breathe:'Out as you curl, in as you lower.'},
+{id:'a-crunch',name:'Crunch',tag:'Abs',dose:[['Sets','3'],['Reps','15'],['Rest','45s']],video:'a-crunch',stills:[['start','Down'],['finish','Up']],
+ setup:['Lie on a mat, knees bent, feet flat.','Hands lightly behind your head, or crossed on your chest.'],
+ steps:['Breathe out and curl your shoulders off the mat, ribs toward your hips.','Pause 1 second at the top.','Lower slowly.'],
+ feel:'Front of your stomach.',avoid:['Pulling your head with your hands. Keep a fist of space between chin and chest','Using momentum','Sitting all the way up'],breathe:'Out on the way up.'},
+{id:'a-side-plank',name:'Side plank',tag:'Abs · sides',dose:[['Sets','3'],['Hold','20–30s each side'],['Rest','45s']],video:'a-side-plank',stills:[['start','Hold']],
+ setup:['Lie on your side, elbow right under your shoulder, forearm flat on the mat.','Legs straight and stacked.'],
+ steps:['Lift your hips so your body is one straight line from head to feet.','Hold and breathe normally.','Switch sides.'],
+ feel:'The side of your waist.',avoid:['Hips sagging toward the floor','Shoulder creeping up to your ear'],easier:'Bend your knees and keep them on the mat.'}
+];
+const B=[
+{id:'b-lat-pulldown',name:'Lat pulldown',tag:'Back · close neutral grip',dose:[['Sets','3'],['Reps','10–12'],['Rest','90s']],video:'b-lat-pulldown',stills:[['start','Arms straight'],['finish','Pulled down']],
+ setup:['Clip the close-grip handle (palms facing each other) onto the top cable.','Adjust the thigh pad so your thighs fit snugly under it.','Pick a weight, stand up to grab the handle, then sit down.'],
+ steps:['Start with arms straight, chest up, leaning back very slightly.','Pull the handle to your upper chest, driving your elbows down toward your hips.','Squeeze 1 second, then let it go back up slowly until your arms are straight.'],
+ feel:'The sides of your back, under your arms.',avoid:['Leaning far back','Letting the weight yank your arms up','Shrugging your shoulders'],breathe:'Out as you pull down, in as it goes up.'},
+{id:'b-incline-press',name:'Incline DB press',tag:'Upper chest',dose:[['Sets','3'],['Reps','8–10'],['Rest','90s']],video:'b-incline-press',stills:[['start','Bottom'],['finish','Top']],
+ setup:['Set the bench to 30–45°. Steeper turns it into a shoulder press.','Sit with the dumbbells on your thighs, lie back and use your knees to help bring them up.','Feet flat, shoulder blades squeezed back into the bench.'],
+ steps:['Press the dumbbells up over your upper chest.','Lower slowly (3 seconds) to upper-chest level, elbows about 45° from your body.','Press back up.'],
+ feel:'Upper chest and the front of your shoulders.',avoid:['Bench set too steep','Bouncing at the bottom','Big arch in your lower back'],breathe:'In on the way down, out as you press.'},
+{id:'b-sa-row',name:'Single-arm DB row',tag:'Back',dose:[['Sets','3'],['Reps','10 each side'],['Rest','75s']],video:'b-sa-row',stills:[['start','Arm long'],['finish','Pulled up']],
+ setup:['Put one hand on the rack or a bench for support.','Step the opposite leg forward, hinge at the hips and keep your back flat.','Let the dumbbell hang under your shoulder.'],
+ steps:['Pull the dumbbell toward your hip (think "into your pocket"), elbow close to your body.','Squeeze 1 second.','Lower slowly to a full stretch. Do all reps, then switch sides.'],
+ feel:'The side of your back and between your shoulder blades.',avoid:['Rounding your back','Twisting your body open to lift','Pulling up to your chest'],breathe:'Out as you pull, in as you lower.'},
+{id:'b-shoulder-press',name:'Seated DB shoulder press',tag:'Shoulders',dose:[['Sets','3'],['Reps','10'],['Rest','90s']],video:'b-shoulder-press',stills:[['start','Bottom'],['finish','Top']],
+ setup:['Set the bench upright, or one notch back.','Sit with the dumbbells on your thighs and use your knees to help bring them up to your shoulders.','Back against the pad, feet flat.'],
+ steps:['Start with the dumbbells at shoulder height, palms forward, elbows slightly in front of you.','Press up until your arms are almost straight. The dumbbells do not need to touch.','Lower slowly back to shoulder height.'],
+ feel:'Shoulders and the back of your arms.',avoid:['Lower back arching off the pad','Elbows going behind your body','Half reps'],breathe:'Out as you press, in as you lower.'},
+{id:'b-straight-arm',name:'Straight-arm cable pulldown',tag:'Lats',dose:[['Sets','3'],['Reps','12–15'],['Rest','60s']],video:'b-straight-arm',stills:[['start','Setup'],['finish','Bar at the thighs']],
+ setup:['Clip a straight bar or rope onto the top cable.','Grab it, take 1–2 steps back and hinge slightly forward with soft knees.','Arms straight out in front at about head height.'],
+ steps:['Keeping your arms straight, sweep the bar down in an arc to your thighs.','Squeeze your back for 1 second.','Let it rise slowly back to eye level.'],
+ feel:'The sides of your back, not your arms.',avoid:['Bending your elbows. That turns it into a triceps exercise','Rounding your back','Bobbing your body to move the weight'],breathe:'Out as you pull down.'},
+{id:'b-pushdown',name:'Cable triceps pushdown',tag:'Triceps · rope',dose:[['Sets','3'],['Reps','12–15'],['Rest','60s']],video:'b-pushdown',stills:[['start','Hands at chest'],['finish','Arms straight']],
+ setup:['Clip the rope onto the top cable.','Stand close, lean slightly forward, elbows pinned to your sides.'],
+ steps:['Push the rope down until your arms are straight, pulling the ends apart at the bottom.','Squeeze the back of your arms 1 second.','Let it come back up slowly until your hands are at chest height.'],
+ feel:'The back of your arms.',avoid:['Elbows moving forward and back','Leaning your body weight on it','Going too heavy'],breathe:'Out as you push down.'},
+{id:'b-leg-raise',name:'Lying leg raise',tag:'Lower abs',dose:[['Sets','3'],['Reps','12'],['Rest','45s']],video:'b-leg-raise',stills:[['start','Legs down'],['finish','Legs up']],
+ setup:['Lie flat on a mat, legs straight.','Hands by your sides or under your hips for support.'],
+ steps:['Press your lower back into the floor.','Raise your legs straight up until they point at the ceiling.','Lower slowly and stop just above the floor.'],
+ feel:'Lower stomach.',avoid:['Lower back lifting off the floor. If it does, do not go as low'],easier:'Bend your knees during the raise.',breathe:'Out as you lift.'},
+{id:'b-bicycle',name:'Bicycle crunch',tag:'Abs · sides',dose:[['Sets','3'],['Reps','20 (10 each side)'],['Rest','45s']],video:'b-bicycle',stills:[['start','Twist one side'],['finish','Twist other side']],
+ setup:['Lie on your back, hands lightly behind your head, shoulders off the mat.','Lift your legs with knees bent at 90°.'],
+ steps:['Bring one elbow toward the opposite knee while the other leg straightens.','Switch sides, slow and controlled.','Rotate your shoulders. Do not only move the elbows.'],
+ feel:'The front and sides of your stomach.',avoid:['Pulling on your neck','Rushing'],breathe:'Out on each twist.'}
+];
+const VIEWS={'warm-up':{t:'Warm-up',s:'About 6–7 minutes, before Day A and Day B.',list:W,warm:1},'day-a':{t:'Day A',s:'8 exercises · about 55–60 min with the warm-up',list:A},'day-b':{t:'Day B',s:'8 exercises · about 55–60 min with the warm-up',list:B}};
+const store={get(k){try{return JSON.parse(localStorage.getItem('lean:'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('lean:'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const list=(t,a,cls)=>a&&a.length?`<h4>${t}</h4><${cls==='ol'?'ol':'ul'} class="${cls==='ol'?'':cls}">${a.map(x=>`<li>${x}</li>`).join('')}</${cls==='ol'?'ol':'ul'}>`:'';
+const para=(t,x)=>x?`<h4>${t}</h4><p>${x}</p>`:'';
+function card(e,i,warm){
+  const vid=e.video?`<video src="${M}${e.video}.mp4" poster="${M}${e.video}-start.jpg" muted loop playsinline preload="none" controls aria-label="${e.name} demo"></video>`
+   :`<div class="ph"><div><b>Video coming soon</b>Follow the steps for now.</div></div>`;
+  const alt=e.video2?`<details class="alt"><summary>${e.video2[1]}</summary><video src="${M}${e.video2[0]}.mp4" poster="${M}${e.video2[0]}-start.jpg" muted loop playsinline preload="none" controls style="width:100%;aspect-ratio:9/16;border-radius:12px;object-fit:cover"></video></details>`:'';
+  const st=e.stills?`<div class="stills ${e.stills.length===1?'one':''}">${e.stills.map(([k,l])=>`<figure><img loading="lazy" src="${M}${e.video}-${k}.jpg" alt="${e.name}: ${l}"><figcaption>${l}</figcaption></figure>`).join('')}</div>`:'';
+  const s=store.get(e.id)||{w:'',s:[]};
+  const nsets=warm?0:+(e.dose.find(d=>d[0]==='Sets')||[0,0])[1];
+  const log=warm?'':`<div class="log"><label for="w-${e.id}">Weight used</label><input type="text" id="w-${e.id}" data-id="${e.id}" value="${esc(s.w||'')}" placeholder="e.g. 8 kg" inputmode="decimal"><div class="sets" role="group" aria-label="Sets done">${Array.from({length:nsets},(_,k)=>`<button class="set" data-id="${e.id}" data-k="${k}" aria-pressed="${!!s.s[k]}" aria-label="Set ${k+1} done">${k+1}</button>`).join('')}</div></div>`;
+  const done=!warm&&nsets&&s.s.filter(Boolean).length>=nsets;
+  return `<article class="card${done?' done':''}" id="c-${e.id}"><div class="media">${vid}${alt}${st}</div>
+  <div class="sec"><div class="hd"><div class="n">${i+1}</div><div><h3>${e.name}</h3><span class="tag">${e.tag}</span></div></div>
+  <div class="dose">${e.dose.map(([k,v])=>`<div><b>${k}</b><span class="num">${v}</span></div>`).join('')}</div>
+  ${list('Set up',e.setup,'ul')}${list('How to do it',e.steps,'ol')}${para('Where you should feel it',e.feel)}${list('Avoid',e.avoid,'avoid')}${para('Breathing',e.breathe)}${para('Easier option',e.easier)}${para('Good to know',e.extra)}${log}</div></article>`;
+}
+const GUIDE=`<div class="vh"><div><h2>How it works</h2><p>Read this once before your first session.</p></div></div><div class="g">
+<div class="box"><h3>Every session</h3><ul><li>Warm-up first, every time.</li><li>Do the exercises in order. Finish all sets of one before moving on.</li><li>Rest the time shown between sets.</li><li>Abs (the last two) can be done back to back if you are short on time.</li></ul></div>
+<div class="box"><h3>Choosing the weight</h3><p>Pick a weight where the last 2 reps are hard but your form stays clean. You should feel you could do 1–2 more, not 5 more.</p></div>
+<div class="box"><h3>Going up</h3><p>When you hit the top of the rep range on all 3 sets, go up a little next time (the next dumbbell, or one plate on the machine). Write your weight in the box under each exercise so you know where you are.</p></div>
+<div class="box"><h3>Stop if</h3><ul><li>You feel a sharp or pinching pain, especially in a joint.</li><li>You feel dizzy or unwell.</li></ul><p style="margin-top:8px">Muscle burn is normal, pain is not. Tell me about it before the next session.</p></div>
+<div class="box"><h3>Check-in</h3><p>Not sure about your form? Film one set from the side and send it to me on WhatsApp.</p></div></div>`;
+const view=document.getElementById('view');
+let io=null;
+function render(){
+  let v=location.hash.slice(1); if(!VIEWS[v]&&v!=='guide') v='warm-up';
+  document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',a.dataset.v===v?'page':'false'));
+  if(io) io.disconnect();
+  if(v==='guide'){view.innerHTML=GUIDE;return}
+  const o=VIEWS[v];
+  view.innerHTML=`<div class="vh"><div><h2>${o.t}</h2><p>${o.s}</p></div>${o.warm?'':`<button class="reset" id="reset">Clear ticks for a new session</button>`}</div>`+o.list.map((e,i)=>card(e,i,o.warm)).join('');
+  io=new IntersectionObserver(es=>es.forEach(x=>{const vd=x.target;if(x.isIntersecting){vd.preload='auto';const p=vd.play();if(p)p.catch(()=>{})}else vd.pause()}),{threshold:.6});
+  view.querySelectorAll('.media > video').forEach(vd=>io.observe(vd));
+  const r=document.getElementById('reset');
+  if(r) r.addEventListener('click',()=>{o.list.forEach(e=>{const s=store.get(e.id);if(s){s.s=[];store.set(e.id,s)}});render()});
+}
+view.addEventListener('click',ev=>{
+  const b=ev.target.closest('.set'); if(!b) return;
+  const id=b.dataset.id,k=+b.dataset.k,s=store.get(id)||{w:'',s:[]};
+  s.s[k]=!s.s[k]; store.set(id,s); b.setAttribute('aria-pressed',!!s.s[k]);
+  const c=document.getElementById('c-'+id),n=c.querySelectorAll('.set').length;
+  c.classList.toggle('done',s.s.filter(Boolean).length>=n);
+});
+view.addEventListener('input',ev=>{
+  const t=ev.target; if(!t.matches('input[data-id]')) return;
+  const s=store.get(t.dataset.id)||{w:'',s:[]}; s.w=t.value; store.set(t.dataset.id,s);
+});
+window.addEventListener('hashchange',()=>{render();window.scrollTo(0,document.querySelector('.tabs').offsetTop)});
+render();
+}
+</script>
+</body>
+</html>
